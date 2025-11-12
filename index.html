@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VividVerse Graphic Design — Home</title>
+  <meta name="description" content="VividVerse — bold, modern graphic design for brands, logos, web and print." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>VV</div>
+        <div>
+          <h1>VividVerse</h1>
+          <p>Graphic design • Branding • Web visuals</p>
+        </div>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#portfolio">Portfolio</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="cta" href="#contact">Get a quote</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-grid">
+          <span class="eyebrow">Branding & digital</span>
+          <h2>We craft bold visual identities that people remember.</h2>
+          <p class="lead">VividVerse is a boutique graphic design studio focused on logos, brand systems, web graphics and print — fast turnaround, high impact.</p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#portfolio">See portfolio</a>
+            <a class="btn btn-outline" href="#contact">Start a project</a>
+          </div>
+
+          <div style="margin-top:14px" class="showcase">
+            <img class="show-img" src="VIVIDVERSE GRAPHIC DESIGN (1).jpg" alt="Example project preview">
+            <div class="show-info">
+              <small>Recent work</small>
+              <div style="font-weight:700">Aurora Coffee — brand & packaging</div>
+              <div style="color:var(--muted);font-size:13px">Logo, packaging & hero image for a specialty coffee shop.</div>
+            </div>
+          </div>
+        </div>
+
+        <aside aria-hidden>
+          <div class="card" style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+            <h3>Fast branding kit</h3>
+            <p>Logo + color system + typography + assets — delivered in source and web formats.</p>
+            <div style="width:100%;display:flex;gap:8px;margin-top:12px">
+              <div style="flex:1;background:linear-gradient(90deg,#0b1220,rgba(255,255,255,0.02));padding:10px;border-radius:10px;text-align:center">Logo</div>
+              <div style="flex:1;background:linear-gradient(90deg,rgba(124,58,237,0.06),rgba(6,182,212,0.04));padding:10px;border-radius:10px;text-align:center">Colors</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services" class="grid services">
+        <div class="card">
+          <h3>Logo & Identity</h3>
+          <p>Custom logos, brand guidelines and versatile identity systems for web and print.</p>
+        </div>
+        <div class="card">
+          <h3>Web & UI Graphics</h3>
+          <p>Hero images, icons, social assets and UI elements that elevate websites and apps.</p>
+        </div>
+        <div class="card">
+          <h3>Packaging & Print</h3>
+          <p>Product packaging, labels and print-ready design prepared for production.</p>
+        </div>
+        <div class="card">
+          <h3>Illustration & Motion</h3>
+          <p>Brand illustrations and animated GIFs for engaging online storytelling.</p>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio">
+        <h2 style="font-size:22px;margin:0 0 12px 0">Selected projects</h2>
+        <div class="portfolio-grid">
+          <a class="work" href="#" aria-label="Project 1"><img src="Ink & Imagination (1).jpg" alt="Project 1"></a>
+          <a class="work" href="#" aria-label="Project 2"><img src="Inspired. Vivid. Unforgettable..jpg" alt="Project 2"></a>
+          <a class="work" href="#" aria-label="Project 3"><img src="business consulting flyers - Made with PosterMyWall.jpg" alt="Project 3"></a>
+          <a class="work" href="#" aria-label="Project 4"><img src="VIVIDVERSE GRAPHIC DESIGN (1).jpg" alt="Project 4"></a>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div>
+          <h2 style="margin:0 0 8px 0">Let's make something vivid</h2>
+          <p style="margin:0 0 12px 0;color:var(--muted)">Tell us about your project — timeline, budget, and a short brief.</p>
+
+          <form action="#" onsubmit="event.preventDefault();alert('This is a demo form — hook it to your backend or email service.');">
+            <input type="text" placeholder="Your name" required />
+            <input type="email" placeholder="Email address" required />
+            <input type="text" placeholder="Company / project name (optional)" />
+            <textarea rows="6" placeholder="Brief description of the project" required></textarea>
+            <div style="display:flex;gap:8px">
+              <button class="btn" type="submit">Send inquiry</button>
+              <a class="btn btn-outline" href="mailto:hello@vividverse.design">Email us</a>
+            </div>
+          </form>
+        </div>
+
+        <aside class="card" aria-hidden style="align-self:start">
+          <h3>Quick info</h3>
+          <p style="color:var(--muted);margin-bottom:10px">Based in Limuru • Remote clients worldwide</p>
+          <p style="font-weight:700;margin:0">Pricing</p>
+          <p style="color:var(--muted);margin:6px 0 0 0">Logo packages from KES 6,500 • Branding kits from KES 18,000</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>VividVerse</strong> — bold design that tells your story.
+        </div>
+        <div style="color:var(--muted)"> 
+          <span style="margin-right:12px">hello@vividverse.design</span>
+          <span>+254 713 947 568</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

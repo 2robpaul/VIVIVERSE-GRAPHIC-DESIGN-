@@ -1,0 +1,179 @@
+:root {
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#7c3aed;
+  --muted:#94a3b8;
+  --glass: rgba(255,255,255,0.04);
+  --maxw:1100px;
+  --radius:14px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg), #071025);
+  color: #e6eef8;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 28px;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 10px 0;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo {
+  width: 56px; height: 56px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), #06b6d4);
+  display: grid; place-items: center;
+  font-weight: 700; font-size: 20px;
+  box-shadow: 0 6px 18px rgba(124,58,237,0.18);
+}
+.brand h1 { font-size: 18px; margin: 0; }
+.brand p { margin: 0; font-size: 12px; color: var(--muted); }
+
+nav { display: flex; gap: 16px; align-items: center; }
+.nav-link {
+  font-size: 14px; color: var(--muted);
+  padding: 8px 12px; border-radius: 10px;
+}
+.nav-link:hover { background: var(--glass); color: #fff; }
+.cta {
+  background: linear-gradient(90deg, var(--accent), #06b6d4);
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 36px 0;
+}
+.hero-grid { display: flex; flex-direction: column; gap: 18px; }
+.eyebrow {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(124,58,237,0.12);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 13px;
+}
+h2 { font-size: 34px; margin: 0; line-height: 1.02; }
+p.lead { color: var(--muted); max-width: 70%; }
+.hero-actions { display: flex; gap: 12px; }
+.btn {
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Showcase */
+.showcase {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+}
+.show-img {
+  width: 120px; height: 80px;
+  border-radius: 10px;
+  background: #081025;
+  display: block;
+  object-fit: cover;
+}
+.show-info small { color: var(--muted); }
+
+/* Services */
+.grid { display: grid; gap: 18px; }
+.services {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 22px;
+}
+.card {
+  background: linear-gradient(180deg, var(--card), rgba(255,255,255,0.02));
+  padding: 18px;
+  border-radius: 12px;
+}
+.card h3 { margin: 0 0 8px 0; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+/* Portfolio */
+.portfolio { margin-top: 26px; }
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+.work {
+  border-radius: 10px;
+  overflow: hidden;
+  background: #060812;
+  min-height: 120px;
+  display: block;
+}
+.work img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Contact */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 26px;
+}
+form { display: grid; gap: 12px; }
+input, textarea {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 12px;
+  border-radius: 10px;
+  color: inherit;
+}
+input::placeholder, textarea::placeholder {
+  color: rgba(230,238,248,0.38);
+}
+
+footer {
+  margin-top: 34px;
+  padding: 24px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Responsive */
+@media(min-width:880px) {
+  .hero { grid-template-columns: 1fr 420px; }
+  .hero-grid h2 { font-size: 40px; }
+  p.lead { max-width: 85%; }
+  .contact { grid-template-columns: 1fr 360px; }
+}
